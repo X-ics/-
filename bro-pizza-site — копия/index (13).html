@@ -1,0 +1,1891 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Бро пицца Халяль · Пицца и доставка в Затоне, Уфа</title>
+<meta name="description" content="Горячая халяль-пицца, шаурма и закуски в Затоне. ТК Заречный, Ахметова, 326/1. Ежедневно 09:00-22:00. Закажите в WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;450;500;550;600;650;700;750;800;900&display=swap">
+<style>
+
+
+
+
+
+
+.dark {
+  color-scheme: dark;
+  --background: oklch(0.129 0.042 264.695);
+  --foreground: oklch(0.984 0.003 247.858);
+  --card: oklch(0.208 0.042 265.755);
+  --card-foreground: oklch(0.984 0.003 247.858);
+  --popover: oklch(0.208 0.042 265.755);
+  --popover-foreground: oklch(0.984 0.003 247.858);
+  --primary: oklch(0.929 0.013 255.508);
+  --primary-foreground: oklch(0.208 0.042 265.755);
+  --secondary: oklch(0.279 0.041 260.031);
+  --secondary-foreground: oklch(0.984 0.003 247.858);
+  --muted: oklch(0.279 0.041 260.031);
+  --muted-foreground: oklch(0.704 0.04 256.788);
+  --accent: oklch(0.279 0.041 260.031);
+  --accent-foreground: oklch(0.984 0.003 247.858);
+  --destructive: oklch(0.704 0.191 22.216);
+  --destructive-foreground: oklch(0.984 0.003 247.858);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.551 0.027 264.364);
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.208 0.042 265.755);
+  --sidebar-foreground: oklch(0.984 0.003 247.858);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.984 0.003 247.858);
+  --sidebar-accent: oklch(0.279 0.041 260.031);
+  --sidebar-accent-foreground: oklch(0.984 0.003 247.858);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.551 0.027 264.364);
+}
+
+
+
+
+:root {
+  --background: oklch(0.974 0.006 85);
+  --foreground: oklch(0.225 0.003 65);
+  --card: oklch(1 0 0);
+  --card-foreground: var(--foreground);
+  --primary: oklch(0.513 0.125 149);
+  --primary-foreground: oklch(1 0 0);
+  --secondary: oklch(0.955 0.009 85);
+  --secondary-foreground: var(--foreground);
+  --muted: oklch(0.955 0.009 85);
+  --muted-foreground: oklch(0.51 0.01 75);
+  --border: oklch(0.91 0.013 85);
+  --input: var(--border);
+  --ring: var(--primary);
+  --hero: oklch(0.218 0.017 152);
+  --hero-foreground: oklch(0.987 0.006 85);
+  --hero-muted: oklch(0.77 0.011 145);
+  --announcement: oklch(0.315 0.055 153);
+  --terracotta: oklch(0.553 0.19 31);
+  --terracotta-soft: oklch(0.959 0.027 36);
+  --primary-soft: oklch(0.957 0.021 145);
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 155px;
+}
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+button,
+input,
+textarea {
+  font: inherit;
+}
+button,
+a,
+input,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+button,
+a {
+  touch-action: manipulation;
+}
+button {
+  cursor: pointer;
+}
+button:disabled {
+  cursor: wait;
+  opacity: 0.55;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+button {
+  border: 0;
+}
+button,
+a,
+input,
+textarea {
+  outline-offset: 4px;
+}
+:focus-visible {
+  outline: 2px solid var(--primary);
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+.announcement {
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  background: var(--announcement);
+  color: var(--hero-foreground);
+  font-size: 11px;
+  letter-spacing: 0.1px;
+}
+.announcement-dot {
+  margin: 0 9px;
+}
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: var(--background);
+  border-bottom: 1px solid var(--border);
+}
+.header-inner {
+  max-width: 1160px;
+  margin: auto;
+  height: 94px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.brand-name {
+  font-size: 25px;
+  line-height: 1;
+  font-weight: 850;
+  letter-spacing: -1.1px;
+}
+.brand-bottom {
+  display: block;
+  margin-top: 6px;
+  color: var(--primary);
+  font-size: 13px;
+  letter-spacing: 2.5px;
+}
+.brand-bottom > span {
+  font-size: 12px;
+  color: var(--muted-foreground);
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.halal-seal {
+  border: 1px solid var(--primary);
+  border-radius: 50%;
+  width: 49px;
+  height: 49px;
+  color: var(--primary);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 7px;
+  font-weight: 750;
+  line-height: 1.2;
+  gap: 1px;
+  transform: rotate(-9deg);
+}
+.halal-seal small {
+  font-size: 7px;
+}
+.site-header nav {
+  display: flex;
+  gap: 29px;
+  font-size: 13px;
+  font-weight: 550;
+}
+.site-header nav a:hover {
+  color: var(--primary);
+}
+.header-cart {
+  background: var(--primary);
+  color: var(--primary-foreground);
+  padding: 14px 19px;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 12px;
+  font-weight: 550;
+}
+.cart-dot {
+  margin: 0 4px;
+  opacity: 0.6;
+}
+.page-container {
+  max-width: 1160px;
+  margin: auto;
+}
+.hero {
+  margin-top: 28px;
+  border-radius: 16px;
+  background: var(--hero);
+  color: var(--hero-foreground);
+  min-height: 465px;
+  position: relative;
+  overflow: hidden;
+}
+.hero-visual {
+  position: absolute;
+  right: 0;
+  width: 55%;
+  height: 100%;
+}
+.hero-visual > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 62% center;
+}
+.hero-copy {
+  position: relative;
+  width: 52%;
+  padding: 40px 0 36px 39px;
+  background: var(--hero);
+  border-radius: 0 80px 80px 0;
+}
+.hero-kicker {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  color: var(--hero-muted);
+  margin-bottom: 20px;
+}
+.live-dot {
+  height: 6px;
+  width: 6px;
+  background: var(--primary);
+  border-radius: 50%;
+}
+.hero h1 {
+  font-size: 43px;
+  font-weight: 730;
+  letter-spacing: -1.65px;
+  line-height: 1.12;
+  max-width: 490px;
+}
+.hero-copy > p {
+  font-size: 12px;
+  line-height: 1.75;
+  max-width: 405px;
+  color: var(--hero-muted);
+  margin: 18px 0 24px;
+}
+.hero-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 30px;
+  background: var(--terracotta);
+  color: var(--hero-foreground);
+  border-radius: 8px;
+  padding: 14px 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.hero-button:hover {
+  filter: brightness(1.1);
+}
+.hero-location {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  margin-top: 28px;
+  font-size: 9px;
+  line-height: 1.8;
+  color: var(--hero-muted);
+}
+.hero-location svg {
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+.hero-hours {
+  font-size: 10px;
+}
+.hero-photo-badge {
+  position: absolute;
+  right: 23px;
+  bottom: 22px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  border-radius: 8px;
+  background: var(--hero-foreground);
+  color: var(--primary);
+  padding: 12px 15px;
+  font-size: 10px;
+  font-weight: 650;
+  transform: rotate(-5deg);
+}
+.service-strip {
+  padding: 27px 5px 29px;
+  border-bottom: 1px solid var(--border);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+.service-strip > div {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.service-strip svg {
+  color: var(--primary);
+  width: 23px;
+  height: 23px;
+  stroke-width: 1.5;
+  flex-shrink: 0;
+}
+.service-strip strong {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+}
+.service-strip small {
+  display: block;
+  font-size: 9px;
+  margin-top: 5px;
+  color: var(--muted-foreground);
+}
+.menu-section {
+  margin-top: 44px;
+}
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+.section-heading h2 {
+  font-size: 37px;
+  font-weight: 700;
+  letter-spacing: -1.4px;
+  line-height: 1.15;
+}
+.section-heading p {
+  font-size: 12px;
+  color: var(--muted-foreground);
+  margin-top: 8px;
+}
+.menu-halal {
+  color: var(--primary);
+  font-size: 10px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.category-tabs {
+  position: sticky;
+  top: 94px;
+  z-index: 20;
+  display: flex;
+  gap: 9px;
+  padding: 23px 0 17px;
+  background: var(--background);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.category-tab {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 12px 19px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  border-radius: 8px;
+  white-space: nowrap;
+  font-size: 11px;
+  font-weight: 550;
+}
+.category-tab span {
+  font-size: 9px;
+  color: var(--muted-foreground);
+  font-weight: 450;
+}
+.category-tab.active {
+  color: var(--primary-foreground);
+  background: var(--primary);
+  border-color: var(--primary);
+}
+.category-tab.active span {
+  color: var(--primary-foreground);
+  opacity: 0.75;
+}
+.menu-note {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  font-size: 10px;
+  color: var(--muted-foreground);
+  margin: 0 0 20px;
+}
+.menu-note > span:first-child {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.menu-note svg {
+  color: var(--primary);
+}
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+.product-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.product-photo {
+  position: relative;
+}
+.food-image {
+  aspect-ratio: 16 / 10;
+  background: var(--muted);
+  overflow: hidden;
+}
+.food-image > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+.product-card:hover .food-image > img {
+  transform: scale(1.025);
+}
+.photo-fallback {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: var(--muted-foreground);
+  gap: 12px;
+}
+.dish-badge {
+  position: absolute;
+  top: 13px;
+  left: 13px;
+  background: var(--card);
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 9px;
+  font-weight: 650;
+  border-radius: 5px;
+  padding: 5px 9px;
+}
+.dish-badge.spicy {
+  background: var(--terracotta-soft);
+  color: var(--terracotta);
+}
+.product-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.product-body h3 {
+  font-size: 17px;
+  letter-spacing: -0.45px;
+  font-weight: 650;
+  line-height: 1.3;
+  min-height: 23px;
+}
+.pizza-size { font-size: 10px; color: var(--muted-foreground); margin: 4px 0 0; font-weight: 600; }
+.ingredients {
+  font-size: 10px;
+  line-height: 1.7;
+  color: var(--muted-foreground);
+  margin-top: 9px;
+  min-height: 55px;
+  flex: 1;
+}
+.jalapeno {
+  width: 100%;
+  background: transparent;
+  color: var(--foreground);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 10px;
+  margin: 17px 0 0;
+  padding-top: 13px;
+  border-top: 1px solid var(--border);
+  cursor: pointer;
+  min-height: 36px;
+  position: relative;
+}
+.jalapeno > span:first-child {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.jalapeno svg {
+  color: var(--primary);
+}
+.toggle-track {
+  width: 30px;
+  height: 17px;
+  border-radius: 20px;
+  background: var(--border);
+  padding: 3px;
+  pointer-events: none;
+}
+.toggle-track::before {
+  content: "";
+  display: block;
+  width: 11px;
+  height: 11px;
+  background: var(--card);
+  border-radius: 50%;
+  transition: transform 0.15s;
+}
+.jalapeno[aria-checked="true"] .toggle-track {
+  background: var(--primary);
+}
+.jalapeno[aria-checked="true"] .toggle-track::before {
+  transform: translateX(13px);
+}
+.jalapeno:focus-visible .toggle-track {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+}
+.dish-note {
+  margin-top: 17px;
+  border-top: 1px solid var(--border);
+  padding-top: 13px;
+  font-size: 10px;
+  color: var(--muted-foreground);
+  min-height: 36px;
+}
+.price-label {
+  font-size: 11px;
+  font-weight: 600;
+  margin: 17px 0 12px;
+}
+.add-button {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  background: var(--primary-soft);
+  color: var(--primary);
+  border-radius: 7px;
+  padding: 12px;
+  font-size: 11px;
+  font-weight: 600;
+}
+.add-button:hover {
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
+.quantity {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--primary-soft);
+  color: var(--primary);
+  border-radius: 7px;
+  height: 41px;
+  font-size: 13px;
+  font-weight: 650;
+}
+.quantity button {
+  height: 100%;
+  width: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  color: inherit;
+}
+.custom-banner {
+  margin: 42px 0 64px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 28px 32px;
+  border-radius: 12px;
+  background: var(--primary-soft);
+  border: 1px solid var(--border);
+}
+.custom-banner h2 {
+  font-size: 21px;
+  letter-spacing: -0.6px;
+}
+.custom-banner p {
+  font-size: 12px;
+  color: var(--muted-foreground);
+  margin-top: 7px;
+}
+.custom-icon {
+  color: var(--primary);
+}
+.custom-banner .secondary-button {
+  margin-left: auto;
+  flex-shrink: 0;
+}
+.contacts {
+  margin-bottom: 62px;
+}
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 25px;
+}
+.contact-details {
+  padding: 31px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--card);
+}
+.contact-details h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+.contact-phone {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-size: 25px;
+  font-weight: 650;
+  letter-spacing: -0.5px;
+}
+.contact-phone svg {
+  color: var(--primary);
+}
+.contact-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 12px;
+  line-height: 1.7;
+  margin-top: 20px;
+}
+.contact-row svg {
+  color: var(--primary);
+  flex-shrink: 0;
+}
+.contact-details .primary-button {
+  display: inline-flex;
+  margin-top: 24px;
+}
+.location-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--secondary);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 32px 20px;
+  text-align: center;
+}
+.location-panel > svg {
+  color: var(--primary);
+  margin-bottom: 13px;
+}
+.location-panel h3 {
+  font-size: 23px;
+  letter-spacing: -0.6px;
+}
+.location-panel p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--muted-foreground);
+  margin-top: 10px;
+}
+.map-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 22px;
+}
+.map-links a {
+  background: var(--card);
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.site-footer {
+  border-top: 1px solid var(--border);
+  padding: 29px 0;
+}
+.site-footer .page-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  font-size: 11px;
+  color: var(--muted-foreground);
+}
+.footer-brand {
+  font-size: 13px;
+  font-weight: 750;
+  color: var(--foreground);
+  letter-spacing: -0.3px;
+}
+.primary-button,
+.secondary-button {
+  padding: 14px 18px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.primary-button {
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
+.secondary-button {
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--foreground);
+}
+.primary-button:hover {
+  filter: brightness(1.08);
+}
+.secondary-button:hover {
+  background: var(--muted);
+}
+.drawer-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background: oklch(0.2 0.01 145 / 0.55);
+  backdrop-filter: blur(3px);
+  animation: overlay-in 0.2s ease-out;
+}
+.cart-drawer {
+  position: fixed;
+  z-index: 60;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  width: 490px;
+  max-width: 100%;
+  background: var(--background);
+  box-shadow: -10px 0 60px oklch(0.2 0 0 / 0.12);
+  overflow-y: auto;
+  animation: drawer-in 0.25s ease-out;
+}
+.drawer-heading {
+  position: sticky;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--background);
+  padding: 22px 27px;
+  border-bottom: 1px solid var(--border);
+  z-index: 2;
+}
+.drawer-heading h2 {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.7px;
+}
+.icon-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  width: 40px;
+  background: var(--muted);
+  border-radius: 50%;
+}
+.cart-form,
+.confirmation {
+  padding: 25px 27px;
+}
+.cart-item {
+  display: grid;
+  grid-template-columns: 90px minmax(0, 1fr);
+  gap: 15px;
+  padding-bottom: 18px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid var(--border);
+}
+.cart-item > img {
+  width: 90px;
+  height: 78px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.cart-item h3 {
+  font-size: 14px;
+  font-weight: 650;
+}
+.cart-item .quantity {
+  margin-top: 10px;
+  width: 125px;
+  height: 34px;
+}
+.option-note {
+  color: var(--primary);
+  font-size: 11px;
+  margin: 5px 0;
+}
+.small-note {
+  font-size: 11px;
+  color: var(--muted-foreground);
+  line-height: 1.65;
+}
+fieldset {
+  border: 0;
+  padding: 0;
+  margin: 24px 0;
+  min-width: 0;
+}
+legend {
+  font-size: 15px;
+  font-weight: 650;
+  margin-bottom: 12px;
+}
+.choice-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 9px;
+}
+.choice-row button {
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  background: var(--card);
+  color: var(--foreground);
+  font-size: 11px;
+  min-height: 43px;
+  padding: 10px 13px;
+  flex: 1;
+}
+.choice-row button.selected {
+  color: var(--primary);
+  border-color: var(--primary);
+  background: var(--primary-soft);
+}
+.cart-form label {
+  display: block;
+  font-size: 12px;
+  font-weight: 550;
+  margin-top: 14px;
+}
+.cart-form input,
+.cart-form textarea {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  background: var(--card);
+  font-size: 12px;
+  margin-top: 7px;
+}
+.cart-form textarea {
+  min-height: 75px;
+  resize: vertical;
+}
+.order-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  font-size: 15px;
+  padding: 19px 0 13px;
+  border-top: 1px solid var(--border);
+}
+.order-summary strong {
+  font-size: 12px;
+}
+.cart-form > .primary-button {
+  width: 100%;
+  margin-top: 18px;
+}
+.privacy-note {
+  margin-top: 12px;
+  text-align: center;
+}
+.save-error {
+  background: var(--terracotta-soft);
+  color: var(--terracotta);
+  font-size: 11px;
+  padding: 12px;
+  border-radius: 6px;
+}
+.save-error button {
+  color: inherit;
+  text-decoration: underline;
+  background: transparent;
+  margin-left: 7px;
+}
+.empty-cart {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 95px 25px;
+  gap: 18px;
+}
+.empty-cart > svg {
+  color: var(--primary);
+}
+.empty-cart h3 {
+  font-size: 24px;
+}
+.empty-cart p {
+  font-size: 13px;
+  color: var(--muted-foreground);
+}
+.confirmation {
+  text-align: center;
+}
+.confirmation-check {
+  width: 72px;
+  height: 72px;
+  margin: 14px auto 20px;
+  border-radius: 50%;
+  background: var(--primary-soft);
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.confirmation h3 {
+  font-size: 23px;
+  line-height: 1.3;
+  letter-spacing: -0.6px;
+}
+.confirmation > p {
+  margin: 13px 0 20px;
+  font-size: 12px;
+  line-height: 1.7;
+  color: var(--muted-foreground);
+}
+.confirmation pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font: inherit;
+  font-size: 11px;
+  line-height: 1.8;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px;
+  text-align: left;
+  margin: 20px 0;
+}
+.confirmation .primary-button,
+.confirmation .secondary-button {
+  width: 100%;
+  margin-top: 10px;
+}
+.text-button {
+  color: var(--muted-foreground);
+  background: transparent;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+  margin-top: 22px;
+}
+@keyframes drawer-in {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+@keyframes overlay-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@media (max-width: 1220px) {
+  .header-inner,
+  .page-container {
+    margin-left: 35px;
+    margin-right: 35px;
+  }
+  .hero h1 {
+    font-size: 40px;
+  }
+}
+@media (max-width: 950px) {
+  .header-inner {
+    gap: 15px;
+  }
+  .site-header nav {
+    gap: 17px;
+    font-size: 11px;
+  }
+  .halal-seal {
+    display: none;
+  }
+  .hero-copy {
+    width: 55%;
+    padding-left: 28px;
+  }
+  .hero h1 {
+    font-size: 34px;
+  }
+  .hero-copy > p {
+    max-width: 320px;
+  }
+  .hero-visual {
+    width: 50%;
+  }
+  .service-strip {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 20px;
+  }
+  .product-grid {
+    gap: 15px;
+  }
+  .product-body {
+    padding: 16px;
+  }
+  .product-body h3 {
+    font-size: 15px;
+  }
+  .ingredients {
+    min-height: 83px;
+  }
+  .contact-phone {
+    font-size: 22px;
+  }
+}
+@media (max-width: 700px) {
+  html {
+    scroll-padding-top: 150px;
+  }
+  .announcement {
+    height: 31px;
+    font-size: 9px;
+    gap: 6px;
+  }
+  .announcement-extra {
+    display: none;
+  }
+  .header-inner,
+  .page-container {
+    margin-left: 18px;
+    margin-right: 18px;
+  }
+  .header-inner {
+    height: 76px;
+    gap: 10px;
+  }
+  .brand-name {
+    font-size: 22px;
+  }
+  .brand-bottom {
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+  .brand-bottom > span {
+    font-size: 10px;
+  }
+  .site-header nav {
+    display: none;
+  }
+  .header-cart {
+    padding: 13px 12px;
+    font-size: 10px;
+    gap: 7px;
+  }
+  .header-cart svg {
+    width: 17px;
+  }
+  .hero {
+    margin-top: 18px;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+  }
+  .hero-copy {
+    width: 100%;
+    padding: 29px 25px 27px;
+    border-radius: 0;
+  }
+  .hero h1 {
+    font-size: 35px;
+    letter-spacing: -1.3px;
+  }
+  .hero-kicker {
+    font-size: 10px;
+    margin-bottom: 17px;
+  }
+  .hero-copy > p {
+    font-size: 12px;
+    line-height: 1.7;
+    max-width: 100%;
+  }
+  .hero-button {
+    padding: 14px 20px;
+    font-size: 12px;
+  }
+  .hero-location {
+    font-size: 9px;
+    margin-top: 22px;
+  }
+  .hero-visual {
+    position: relative;
+    order: 2;
+    width: 100%;
+    height: 230px;
+  }
+  .hero-visual > img {
+    object-position: center 60%;
+  }
+  .hero-photo-badge {
+    right: 17px;
+    bottom: 17px;
+  }
+  .service-strip {
+    padding: 23px 0;
+    gap: 22px 10px;
+  }
+  .service-strip > div {
+    gap: 9px;
+  }
+  .service-strip strong {
+    font-size: 10px;
+  }
+  .service-strip small {
+    font-size: 8px;
+    line-height: 1.4;
+  }
+  .service-strip svg {
+    width: 20px;
+    height: 20px;
+  }
+  .menu-section {
+    margin-top: 31px;
+  }
+  .section-heading h2 {
+    font-size: 31px;
+  }
+  .section-heading p {
+    font-size: 10px;
+  }
+  .menu-halal {
+    font-size: 9px;
+    gap: 4px;
+  }
+  .menu-halal svg {
+    width: 13px;
+  }
+  .category-tabs {
+    top: 112px;
+    padding: 20px 0 14px;
+    gap: 7px;
+    margin-right: -18px;
+  }
+  .category-tab {
+    padding: 12px 15px;
+    font-size: 11px;
+  }
+  .menu-note {
+    align-items: flex-start;
+    margin: 2px 0 18px;
+    font-size: 9px;
+  }
+  .menu-note > span:last-child {
+    display: none;
+  }
+  .menu-note > span:first-child {
+    gap: 6px;
+  }
+  .product-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+  .product-body {
+    padding: 21px;
+  }
+  .product-body h3 {
+    font-size: 19px;
+  }
+  .ingredients {
+    font-size: 12px;
+    min-height: 0;
+  }
+  .jalapeno,
+  .dish-note {
+    font-size: 12px;
+    min-height: 40px;
+  }
+  .price-label {
+    font-size: 13px;
+  }
+  .add-button {
+    padding: 14px;
+    font-size: 13px;
+  }
+  .quantity {
+    height: 46px;
+  }
+  .dish-badge {
+    font-size: 10px;
+  }
+  .custom-banner {
+    margin: 30px 0 42px;
+    padding: 24px;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .custom-icon {
+    display: none;
+  }
+  .custom-banner h2 {
+    font-size: 21px;
+  }
+  .custom-banner p {
+    font-size: 12px;
+    line-height: 1.7;
+  }
+  .custom-banner .secondary-button {
+    margin: 7px 0 0;
+  }
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+  .contact-details {
+    padding: 25px;
+  }
+  .contact-phone {
+    font-size: 23px;
+    gap: 10px;
+  }
+  .contact-row {
+    font-size: 11px;
+  }
+  .location-panel {
+    min-height: 290px;
+  }
+  .contacts {
+    margin-bottom: 40px;
+  }
+  .site-footer .page-container {
+    flex-wrap: wrap;
+    font-size: 10px;
+  }
+  .footer-brand {
+    width: 100%;
+  }
+  .cart-form,
+  .confirmation {
+    padding: 23px 20px;
+  }
+  .drawer-heading {
+    padding: 18px 20px;
+  }
+}
+@media (max-width: 360px) {
+  .header-inner,
+  .page-container {
+    margin-left: 12px;
+    margin-right: 12px;
+  }
+  .brand-name {
+    font-size: 19px;
+  }
+  .header-cart {
+    font-size: 9px;
+    padding: 12px 10px;
+  }
+  .hero h1 {
+    font-size: 31px;
+  }
+  .hero-copy {
+    padding: 24px 20px;
+  }
+  .contact-phone {
+    font-size: 20px;
+  }
+  .map-links {
+    gap: 6px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+body{font-family:"Golos Text",Arial,sans-serif;background-color:var(--background);color:var(--foreground)}
+*{box-sizing:border-box;border-color:var(--border)}
+
+/* Mobile layout hardening */
+html, body { max-width: 100%; overflow-x: hidden; }
+.header-inner, .page-container, .product-card, .product-body { min-width: 0; }
+.service-strip > div > span:first-child { flex: 0 0 23px; width: 23px; text-align: center; }
+.food-image { position: relative; background: #f4eadb; }
+.food-image > img { display: block; }
+.photo-fallback, .image-fallback {
+  background: #f4eadb; color: #806b55; text-align: center;
+  padding: 18px; box-sizing: border-box;
+}
+.photo-fallback { min-height: 100%; font-size: 13px; }
+.photo-fallback span:first-child, .image-fallback span { font-size: 25px; }
+.image-fallback { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; }
+.image-fallback[hidden] { display: none; }
+.hero-image-fallback { min-height: 100%; }
+.cart-image-wrap { width: 80px; height: 70px; flex: 0 0 80px; position: relative; overflow: hidden; border-radius: 7px; background: #f4eadb; }
+.cart-image-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.cart-image-wrap .image-fallback { font-size: 9px; padding: 5px; }
+@media (max-width: 767px) {
+  .header-inner { height: auto; min-height: 76px; padding: 10px 0 9px; flex-wrap: wrap; column-gap: 10px; row-gap: 9px; }
+  .brand { min-width: 0; flex: 1 1 auto; gap: 8px; }
+  .brand-name { font-size: clamp(18px, 5.4vw, 22px); }
+  .brand-bottom { letter-spacing: 1.7px; }
+  .header-cart { flex: 0 0 auto; white-space: nowrap; }
+  .site-header nav { display: flex; order: 3; flex: 1 0 100%; width: 100%; min-width: 0; gap: clamp(18px, 6vw, 30px); overflow-x: auto; white-space: nowrap; padding: 2px 0 4px; scrollbar-width: none; -webkit-overflow-scrolling: touch; font-size: 12px; }
+  .site-header nav::-webkit-scrollbar, .category-tabs::-webkit-scrollbar { display: none; }
+  .category-tabs { overflow-x: auto; overflow-y: hidden; white-space: nowrap; flex-wrap: nowrap; -webkit-overflow-scrolling: touch; }
+  .category-tab { flex: 0 0 auto; white-space: nowrap; }
+  .service-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 12px; }
+  .service-strip > div { min-width: 0; align-items: flex-start; }
+  .service-strip > div > span:last-child { min-width: 0; }
+  .service-strip strong, .service-strip small { overflow-wrap: anywhere; }
+  .service-strip svg { flex: 0 0 20px; }
+  .product-grid { grid-template-columns: minmax(0, 1fr); }
+  .product-card { width: 100%; }
+  .product-body h3, .ingredients { overflow-wrap: anywhere; }
+}
+@media (max-width: 390px) {
+  .header-inner, .page-container { margin-left: 12px; margin-right: 12px; }
+  .service-strip { grid-template-columns: minmax(0, 1fr); }
+  .service-strip > div { align-items: center; }
+  .category-tabs { margin-right: -12px; padding-right: 12px; }
+}
+
+
+/* Compact 2-column storefront for phones (<=768px) */
+@media (max-width: 768px) {
+  .service-strip {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    padding: 18px 0;
+  }
+  .service-strip > div {
+    min-width: 0;
+    min-height: 58px;
+    gap: 8px;
+    align-items: center;
+  }
+  .service-strip > div > span:first-child {
+    flex: 0 0 23px;
+    width: 23px;
+  }
+  .service-strip strong {
+    font-size: 10px;
+    line-height: 1.3;
+  }
+  .service-strip small {
+    font-size: 8px;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+  }
+
+  .category-tabs {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+    max-width: 100%;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .category-tabs::-webkit-scrollbar { display: none; }
+  .category-tab {
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    align-items: stretch;
+  }
+  .product-card {
+    min-width: 0;
+    width: 100%;
+    border-radius: 10px;
+  }
+  .product-photo,
+  .food-image {
+    display: block;
+    width: 100%;
+    height: 120px;
+    aspect-ratio: auto;
+  }
+  .food-image > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .product-body {
+    min-width: 0;
+    padding: 10px;
+  }
+  .product-body h3 {
+    min-height: 0;
+    font-size: 14px;
+    line-height: 1.3;
+    letter-spacing: -0.2px;
+    overflow-wrap: anywhere;
+  }
+  .ingredients {
+    min-height: 0;
+    flex: 0 0 auto;
+    margin-top: 6px;
+    font-size: 10px;
+    line-height: 1.4;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+  }
+  .jalapeno {
+    width: 100%;
+    min-height: 38px;
+    height: 38px;
+    margin: 8px 0 0;
+    padding: 0 2px;
+    gap: 4px;
+    font-size: 9px;
+    border-top: 1px solid var(--border);
+  }
+  .jalapeno > span:first-child { gap: 3px; min-width: 0; }
+  .jalapeno > span:first-child > span { white-space: nowrap; }
+  .toggle-track { flex: 0 0 30px; }
+  .dish-note {
+    min-height: 38px;
+    margin-top: 8px;
+    padding-top: 9px;
+    font-size: 9px;
+    line-height: 1.3;
+  }
+  .price-label {
+    margin: 8px 0;
+    font-size: 10px;
+    line-height: 1.25;
+  }
+  .add-button {
+    width: 100%;
+    min-height: 38px;
+    height: 38px;
+    padding: 0 5px;
+    gap: 4px;
+    font-size: 9px;
+    line-height: 1.1;
+    white-space: normal;
+  }
+  .product-body > .quantity {
+    width: 100%;
+    height: 38px;
+    min-height: 38px;
+  }
+  .product-body > .quantity button { width: 38px; }
+  .dish-badge {
+    top: 7px;
+    left: 7px;
+    padding: 4px 6px;
+    font-size: 8px;
+  }
+}
+
+@media (max-width: 390px) {
+  .service-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .service-strip > div { align-items: center; }
+  .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .product-body { padding: 10px; }
+  .jalapeno { font-size: 8px; }
+  .add-button { font-size: 8px; }
+}
+
+/* Final mobile grid guard: two equal, shrink-safe columns. */
+@media (max-width: 768px) {
+  .product-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; width: 100%; }
+  .product-grid > .product-card { min-width: 0; max-width: 100%; }
+  .product-card, .product-body, .food-image { box-sizing: border-box; }
+}
+
+
+/* Mobile-only fixed controls; existing layout rules remain unchanged. */
+@media (max-width: 768px) {
+  body { padding-bottom: 80px; }
+  .mobile-cart-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    right: 16px;
+    bottom: 72px;
+    width: 54px;
+    height: 54px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: #238a45;
+    color: #ffffff;
+    font: inherit;
+    font-size: 23px;
+    line-height: 1;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, .22);
+    z-index: 950;
+    cursor: pointer;
+  }
+  .mobile-cart-button .mobile-cart-count {
+    position: absolute;
+    top: -3px;
+    right: -3px;
+    min-width: 20px;
+    height: 20px;
+    padding: 0 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: #d93025;
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 20px;
+    box-sizing: border-box;
+  }
+  .mobile-bottom-nav {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: stretch;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 56px;
+    background: #ffffff;
+    border-top: 1px solid #e6e1d8;
+    z-index: 900;
+    box-sizing: border-box;
+  }
+  .mobile-bottom-nav a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    padding: 0 3px;
+    color: #343434;
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.15;
+    text-align: center;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+}
+@media (min-width: 769px) {
+  .mobile-cart-button, .mobile-bottom-nav { display: none; }
+}
+
+</style>
+</head>
+<body>
+<div class="announcement"><span>♧</span><span>100% Халяль <span class="announcement-dot">·</span> Свежая пицца из печи <span class="announcement-extra">· Самовывоз и доставка в Затоне (Уфа)</span></span></div>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="#"><span class="brand-name">БРО ПИЦЦА<span class="brand-bottom">ХАЛЯЛЬ <span>· Уфа</span></span></span><span class="halal-seal">♧<span>ХАЛЯЛЬ</span><small>100%</small></span></a>
+<nav aria-label="Основная навигация"><a href="#menu" data-category="pizza">Пицца</a><a href="#menu" data-category="snacks">Закуски</a><a href="#menu" data-category="custom">Под заказ</a><a href="#contacts">Контакты</a></nav>
+<button class="header-cart" id="openCart"><span>▣</span><span>Корзина <span class="cart-dot">·</span> <b id="cartCount">0</b> шт.</span></button>
+</div></header>
+<main class="page-container">
+<section class="hero" aria-labelledby="hero-title">
+<div class="hero-visual"><img src="images/banner.jpg" alt="Горячая пицца с халяль-пепперони, сыром и базиликом" width="1200" height="800" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="image-fallback hero-image-fallback" hidden><span>♧</span><strong>Горячая халяль-пицца</strong></div><div class="hero-photo-badge">♧ <span>Только халяль-<br>продукты</span></div></div>
+<div class="hero-copy"><div class="hero-kicker"><span class="live-dot"></span>Свежая. Горячая. Твоя.</div>
+<h1 id="hero-title">Горячая халяль-пицца из печи -<br>с пылу с жару</h1>
+<p>Готовим из свежих халяль-продуктов в Затоне. Выбирайте начинку, добавляйте опцию «Халапеньо» и отправляйте заказ сразу в WhatsApp или Telegram.</p>
+<a class="hero-button" href="#menu">Смотреть меню <span>↓</span></a>
+<div class="hero-location"><span>⌖</span><span>ТК Заречный, ул. Ахметова, 326/1 (павильон 7-4)<br><span class="hero-hours">Ежедневно 09:00-22:00</span></span></div></div></section>
+<div class="service-strip">
+<div><span>♧</span><span><strong>100% Халяль</strong><small>Тщательно выбираем продукты</small></span></div>
+<div><span>♨</span><span><strong>Из печи к вашему столу</strong><small>Готовим после вашего заказа</small></span></div>
+<div><span>▣</span><span><strong>Рядом, в Затоне</strong><small>Самовывоз и доставка</small></span></div>
+<div><span>☏</span><span><strong>Заказ без лишних шагов</strong><small>Через WhatsApp или Telegram</small></span></div>
+</div>
+<section id="menu" class="menu-section"><div class="section-heading"><div><h2>Меню</h2><p>Твоя любимая пицца и кое-что ещё</p></div><span class="menu-halal">✓ Всё меню халяль</span></div>
+<nav class="category-tabs" aria-label="Категории меню">
+<button class="category-tab active" data-filter="all">Все <span>17</span></button><button class="category-tab" data-filter="pizza">Пицца <span>10 видов</span></button><button class="category-tab" data-filter="snacks">Также в продаже <span>4</span></button><button class="category-tab" data-filter="custom">Делаем под заказ <span>3</span></button>
+</nav>
+<div class="menu-note"><span>♧ Любите поострее? Добавьте халапеньо к любой пицце.</span><span>Цены уточняйте при заказе</span></div>
+<div class="product-grid" id="productGrid"></div></section>
+<section class="custom-banner"><div class="custom-icon">◷</div><div><h2>К вашему празднику и не только</h2><p>Торты, горячие лепешки и самса. Приготовим под заказ, детали обсудим лично.</p></div><a class="secondary-button" href="#menu" data-category="custom">Выбрать ↗</a></section>
+<section id="contacts" class="contacts"><div class="section-heading"><div><h2>Заглядывайте к нам</h2><p>Мы рядом, в Затоне</p></div><span class="menu-halal">⌖ Уфа · Затон</span></div>
+<div class="contact-grid"><div class="contact-details"><h3>Бро пицца Халяль</h3><a class="contact-phone" href="tel:+79273317675">+7 (927) 331-76-75 <span>♧</span></a>
+<div class="contact-row"><span>⌖</span><p>г. Уфа, м-н Затон, ТК Заречный,<br>ул. Ахметова, 326/1, павильон 7-4</p></div>
+<div class="contact-row"><span>◷</span><p>Ежедневно с 09:00 до 22:00</p></div>
+<a class="primary-button" href="https://wa.me/79273317675" target="_blank" rel="noreferrer">☏ Написать в WhatsApp ↗</a></div>
+<div class="location-panel"><span>⌖</span><h3>ТК Заречный</h3><p>ул. Ахметова, 326/1<br>Павильон 7-4</p><div class="map-links"><a href="https://2gis.ru/ufa/search/Ахметова%20326%2F1" target="_blank" rel="noreferrer">Открыть в 2ГИС ↗</a><a href="https://yandex.ru/maps/?text=Уфа%20Ахметова%20326%2F1" target="_blank" rel="noreferrer">Яндекс Карты ↗</a></div></div></div></section>
+</main>
+<footer class="site-footer"><div class="page-container"><span class="footer-brand">БРО ПИЦЦА ХАЛЯЛЬ</span><span>С пылу с жару. Для своих.</span><span>Уфа · Затон</span></div></footer>
+<div id="drawerMount"></div>
+<button class="mobile-cart-button" id="mobileCartButton" type="button" aria-label="Открыть корзину">▣<span class="mobile-cart-count" id="mobileCartCount">0</span></button>
+<nav class="mobile-bottom-nav" aria-label="Мобильная навигация">
+  <a href="#menu" data-category="pizza">Пицца</a>
+  <a href="#menu" data-category="snacks">Закуски</a>
+  <a href="#menu" data-category="custom">Под заказ</a>
+  <a href="#contacts">Контакты</a>
+</nav>
+<script>
+/* ES5-compatible menu and cart runtime for older mobile WebViews. */
+var MENU = [{"id":"vegetable","name":"Овощная пицца","ingredients":"Томатный соус, фирменный соус, сыр моцарелла, помидоры, болгарский перец, халапеньо (по желанию).","category":"pizza","badge":null,"image":"images/1.png","price":500},{"id":"indian","name":"Пицца Indian spicy","ingredients":"Томатный соус, фирменный соус, сыр моцарелла, перец болгарский, помидоры, халапеньо.","category":"pizza","badge":"Острая","image":"images/2.png","price":500},{"id":"spicy","name":"Пицца Острая","ingredients":"Томатный соус, фирменный соус, сыр моцарелла, болгарский перец, куриное филе, халапеньо.","category":"pizza","badge":"Острая","image":"images/3.png","price":600},{"id":"meat","name":"Пицца Мясная конина/куриная","ingredients":"Томатный соус, фирменный соус, сыр моцарелла, куриное филе, окорок конины, халапеньо (по желанию).","category":"pizza","badge":"Хит","image":"images/4.png","price":600},{"id":"mushroom","name":"Пицца с грибами","ingredients":"Томатный соус, фирменный соус, сыр моцарелла, помидоры, грибы шампиньоны, халапеньо (по желанию).","category":"pizza","badge":null,"image":"images/5.png","price":500},{"id":"pepperoni","name":"Пицца Пепперони","ingredients":"Томатный соус, фирменный соус, сыр моцарелла, колбаса пепперони (халяль), халапеньо (по желанию).","category":"pizza","badge":"Халяль","image":"images/6.png","price":600},{"id":"hawaiian","name":"Пицца Гавайский вкус","ingredients":"Томатный соус, фирменный соус, сыр моцарелла, куриное филе, ананас.","category":"pizza","badge":null,"image":"images/7.png","price":600},{"id":"chicken","name":"Пицца мясная (куриная)","ingredients":"Томатный соус, фирменный соус, сыр моцарелла, куриное филе, помидоры, халапеньо (по желанию).","category":"pizza","badge":null,"image":"images/8.png","price":600},{"id":"margherita","name":"Пицца Маргарита","ingredients":"Томатный соус, фирменный соус, сыр моцарелла, помидоры, халапеньо (по желанию).","category":"pizza","badge":null,"image":"images/9.png","price":500},{"id":"cheese","name":"Пицца Сырная","ingredients":"Томатный соус, фирменный соус, сыр моцарелла, сыр Чеддер, халапеньо (по желанию).","category":"pizza","badge":null,"image":"images/10.png","price":500},{"id":"shawarma","name":"Шаурма (куриная)","ingredients":"Сочная куриная шаурма в лаваше (халяль).","category":"snacks","badge":null,"image":"images/11.jpg","price":null},{"id":"fries","name":"Картошка фри","ingredients":"Хрустящий золотистый картофель фри.","category":"snacks","badge":null,"image":"images/12.jpg","price":null},{"id":"nuggets","name":"Наггетсы","ingredients":"Куриные наггетсы в хрустящей панировке (халяль).","category":"snacks","badge":null,"image":"images/13.jpg","price":null},{"id":"drinks","name":"Напитки","ingredients":"Прохладительные напитки в ассортименте.","category":"snacks","badge":null,"image":"images/14.jpg","price":null},{"id":"cake","name":"Торты на заказ","ingredients":"Домашние халяль-торты к вашему празднику (предзаказ).","category":"custom","badge":"Под заказ","image":"images/15.jpg","price":null},{"id":"flatbread","name":"Лепешки","ingredients":"Свежие горячие лепешки (под заказ).","category":"custom","badge":"Под заказ","image":"images/16.jpg","price":null},{"id":"samsa","name":"Самса","ingredients":"Сочная слоеная самса с мясом (халяль, под заказ).","category":"custom","badge":"Под заказ","image":"images/17.jpg","price":null}];
+var PHONE = "79273317675";
+var STORAGE_KEY = "bro-cart-items";
+var cart = loadCart();
+var activeFilter = "all";
+var jalapeno = {};
+var confirmation = null;
+
+function $(selector) { return document.querySelector(selector); }
+function byId(id) { return document.getElementById(id); }
+function hasClass(el, name) { return el && (" " + el.className + " ").indexOf(" " + name + " ") !== -1; }
+function addClass(el, name) { if (el && !hasClass(el, name)) el.className = (el.className ? el.className + " " : "") + name; }
+function removeClass(el, name) { if (!el) return; el.className = (" " + el.className + " ").replace(" " + name + " ", " ").replace(/^\s+|\s+$/g, ""); }
+function closestWithAttribute(el, attr) {
+  while (el && el !== document) {
+    if (el.getAttribute && el.getAttribute(attr) !== null) return el;
+    el = el.parentNode;
+  }
+  return null;
+}
+function esc(value) {
+  return String(value).replace(/[&<>"']/g, function(c) {
+    return {"&":"&amp;", "<":"&lt;", ">":"&gt;", "\"":"&quot;", "'":"&#39;"}[c];
+  });
+}
+function findProduct(id) {
+
+function cartKnownTotal() {
+  var total = 0, i, product;
+  for (i = 0; i < cart.length; i++) {
+    product = findProduct(cart[i].productId);
+    if (product && typeof product.price === "number") total += product.price * cart[i].quantity;
+  }
+  return total;
+}
+function cartHasUnpricedItems() {
+  var i, product;
+  for (i = 0; i < cart.length; i++) {
+    product = findProduct(cart[i].productId);
+    if (!product || typeof product.price !== "number") return true;
+  }
+  return false;
+}
+function rubles(value) { return String(value).replace(/\B(?=(\d{3})+(?!\d))/g, " ") + " ₽"; }
+  var i;
+  for (i = 0; i < MENU.length; i++) if (MENU[i].id === id) return MENU[i];
+  return null;
+}
+function loadCart() {
+  try {
+    var value = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+    var result = [], i, item;
+    if (!Array.isArray(value)) return result;
+    for (i = 0; i < value.length; i++) {
+      item = value[i];
+      if (item && findProduct(item.productId) && typeof item.quantity === "number" && item.quantity > 0 && item.quantity <= 99 && Math.floor(item.quantity) === item.quantity && typeof item.jalapeno === "boolean") result.push(item);
+    }
+    return result;
+  } catch (e) { return []; }
+}
+function saveCart() { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(cart)); } catch (e) {} }
+function count() { var total = 0, i; for (i = 0; i < cart.length; i++) total += cart[i].quantity; return total; }
+function updateCartCount() { var total = String(count()); var el = byId("cartCount"); var mobileEl = byId("mobileCartCount"); if (el) el.textContent = total; if (mobileEl) mobileEl.textContent = total; }
+function productQty(id, withJalapeno) {
+  var i;
+  for (i = 0; i < cart.length; i++) if (cart[i].productId === id && cart[i].jalapeno === withJalapeno) return cart[i].quantity;
+  return 0;
+}
+function renderMenu() {
+  var grid = byId("productGrid");
+  if (!grid) return;
+  var list = [], i, p, j, q, html = "";
+  for (i = 0; i < MENU.length; i++) if (activeFilter === "all" || MENU[i].category === activeFilter) list.push(MENU[i]);
+  for (i = 0; i < list.length; i++) {
+    p = list[i]; j = !!jalapeno[p.id]; q = productQty(p.id, j);
+    html += '<article class="product-card" aria-label="' + esc(p.name) + '">';
+    html += '<div class="product-photo"><div class="food-image"><img src="' + esc(p.image) + '" alt="' + esc(p.name) + '" width="544" height="340" loading="' + (i < 3 ? 'eager' : 'lazy') + '" onerror="this.hidden=true;this.nextElementSibling.hidden=false">';
+    html += '<div class="photo-fallback image-fallback" hidden><span>♧</span><strong>' + esc(p.name) + '</strong></div></div>';
+    if (p.badge) html += '<span class="dish-badge ' + (p.badge === 'Острая' ? 'spicy' : '') + '">' + (p.badge === 'Острая' ? '♨ ' : '') + esc(p.badge) + '</span>';
+    html += '</div><div class="product-body"><h3>' + esc(p.name) + '</h3>' + (p.category === 'pizza' ? '<p class="pizza-size">33 см · &gt;500 г</p>' : '') + '<p class="ingredients">' + (p.category === 'pizza' ? 'Состав: ' : '') + esc(p.ingredients) + '</p>';
+    if (p.category === 'pizza') html += '<button class="jalapeno" type="button" role="switch" aria-checked="' + String(j) + '" data-jalapeno="' + esc(p.id) + '"><span>♨ <span>+ Халапеньо</span></span><span class="toggle-track"></span></button>';
+    else html += '<div class="dish-note">' + (p.category === 'custom' ? 'Приготовим под заказ' : 'Свежеприготовленное блюдо') + '</div>';
+    html += '<div class="price-label">' + (p.price ? p.price + ' ₽' : 'Уточнить при заказе') + '</div>';
+    if (q) html += '<div class="quantity"><button type="button" aria-label="Убрать" data-change="' + esc(p.id) + '" data-j="' + String(j) + '" data-delta="-1">−</button><span>' + q + '</span><button type="button" aria-label="Добавить" data-change="' + esc(p.id) + '" data-j="' + String(j) + '" data-delta="1">+</button></div>';
+    else html += '<button type="button" class="add-button" data-change="' + esc(p.id) + '" data-j="' + String(j) + '" data-delta="1">＋ Добавить в корзину</button>';
+    html += '</div></article>';
+  }
+  grid.innerHTML = html;
+}
+function renderProducts() { renderMenu(); }
+function change(id, withJalapeno, delta) {
+  var product = findProduct(id), i, item = null;
+  if (!product) return;
+  withJalapeno = product.category === "pizza" && withJalapeno;
+  for (i = 0; i < cart.length; i++) if (cart[i].productId === id && cart[i].jalapeno === withJalapeno) { item = cart[i]; break; }
+  if (!item) { if (delta > 0) cart.push({productId:id, jalapeno:withJalapeno, quantity:Math.min(99, delta)}); }
+  else { item.quantity = Math.min(99, item.quantity + delta); if (item.quantity <= 0) cart.splice(i, 1); }
+  saveCart(); renderMenu(); updateCartCount();
+  if (byId("cartDrawer")) renderDrawer();
+}
+function receipt(id, data) {
+  var lines = [], i, product;
+  for (i = 0; i < cart.length; i++) {
+    product = findProduct(cart[i].productId);
+    lines.push((product ? product.name : "Блюдо") + (cart[i].jalapeno ? " + Халапеньо" : "") + " × " + cart[i].quantity + (product && typeof product.price === "number" ? " — " + rubles(product.price) + " / шт. = " + rubles(product.price * cart[i].quantity) : " — Уточнить при заказе"));
+  }
+  var totalLine = "Итого за позиции с указанной ценой: " + rubles(cartKnownTotal());
+  if (cartHasUnpricedItems()) totalLine += ". Стоимость остальных позиций и доставки уточняется.";
+  return ["Заказ " + id + " · Бро пицца Халяль"].concat(lines).concat(["", totalLine, data.delivery === "delivery" ? "Доставка: " + data.address : "Самовывоз: ТК Заречный, павильон 7-4", "Готовность: " + data.timing, "Имя: " + data.name, "Телефон: " + data.phone, data.comment ? "Комментарий: " + data.comment : "", "Пожалуйста, подтвердите заказ и время готовности."]).filter(function(x) { return !!x; }).join("\n");
+}
+function openDrawer() { confirmation = null; renderDrawer(); }
+function closeDrawer() { var mount = byId("drawerMount"); if (mount) mount.innerHTML = ""; }
+function renderDrawer() {
+  var mount = byId("drawerMount");
+  if (!mount) return;
+  mount.innerHTML = '<div class="drawer-overlay" id="drawerOverlay"></div><aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-label="Ваш заказ"><div class="drawer-heading"><h2>Ваш заказ</h2><button class="icon-button" id="closeCart" aria-label="Закрыть корзину">×</button></div><div id="drawerContent"></div></aside>';
+  byId("drawerOverlay").onclick = closeDrawer; byId("closeCart").onclick = closeDrawer; renderDrawerContent();
+}
+function renderDrawerContent() {
+  var el = byId("drawerContent"), i, item, product, html = "", delivery = "pickup", timing = "Как можно скорее";
+  if (!el) return;
+  if (confirmation) {
+    el.innerHTML = '<div class="confirmation"><div class="confirmation-check">✓</div><h3>Заказ ' + esc(confirmation.id) + ' готов к отправке</h3><p>Остался один шаг: отправьте заказ в мессенджер. Мы подтвердим стоимость и время готовности.</p><pre>' + esc(confirmation.receipt) + '</pre><a class="primary-button" href="https://wa.me/' + PHONE + '?text=' + encodeURIComponent(confirmation.receipt) + '" target="_blank" rel="noreferrer">☏ Отправить заказ в WhatsApp ↗</a><a class="secondary-button" href="https://t.me/share/url?url=' + encodeURIComponent('https://wa.me/' + PHONE) + '&text=' + encodeURIComponent(confirmation.receipt) + '" target="_blank" rel="noreferrer">➤ Отправить заказ в Telegram</a><button class="text-button" id="backOrder">← Вернуться к заказу</button></div>';
+    byId("backOrder").onclick = function() { confirmation = null; renderDrawerContent(); }; return;
+  }
+  if (!cart.length) {
+    el.innerHTML = '<div class="empty-cart"><span>▣</span><h3>Пока здесь пусто</h3><p>Выберите пиццу или закуски в меню.</p><button class="primary-button" id="emptyClose">Смотреть меню</button></div>';
+    byId("emptyClose").onclick = closeDrawer; return;
+  }
+  html = '<form class="cart-form" id="orderForm"><div class="cart-items">';
+  for (i = 0; i < cart.length; i++) {
+    item = cart[i]; product = findProduct(item.productId); if (!product) continue;
+    html += '<div class="cart-item"><div class="cart-image-wrap"><img src="' + esc(product.image) + '" alt="" width="80" height="70" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="image-fallback" hidden><span>♧</span><strong>' + esc(product.name) + '</strong></div></div><div><h3>' + esc(product.name) + '</h3>' + (item.jalapeno ? '<p class="option-note">+ Халапеньо</p>' : '') + '<p class="small-note">' + (typeof product.price === 'number' ? rubles(product.price) + ' / шт.' : 'Уточнить при заказе') + '</p><div class="quantity"><button type="button" data-cart-change="' + esc(item.productId) + '" data-j="' + String(item.jalapeno) + '" data-delta="-1">−</button><span>' + item.quantity + '</span><button type="button" data-cart-change="' + esc(item.productId) + '" data-j="' + String(item.jalapeno) + '" data-delta="1">+</button></div></div></div>';
+  }
+  html += '</div><fieldset><legend>Как получить заказ?</legend><div class="choice-row"><button type="button" class="selected" data-delivery="pickup">Самовывоз</button><button type="button" data-delivery="delivery">Доставка</button></div><p class="small-note" id="deliveryNote">ТК Заречный, пав. 7-4</p><label id="addressLabel" style="display:none">Адрес доставки<input name="address" placeholder="Улица, дом, квартира" maxlength="250"></label></fieldset><fieldset><legend>Когда приготовить?</legend><div class="choice-row"><button type="button" class="selected" data-timing="now">Как можно скорее</button><button type="button" data-timing="scheduled">К определенному времени</button></div><label id="timeLabel" style="display:none">Время готовности<input name="time" type="time" min="09:00" max="22:00"></label></fieldset><fieldset><legend>Ваши контакты</legend><label>Имя<input name="name" required autocomplete="name" placeholder="Как к вам обращаться?" maxlength="80" pattern=".*\\S.*"></label><label>Телефон<input name="phone" required type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" pattern="\\+?[0-9\\s()\\-]{10,20}" maxlength="20"></label><label>Комментарий<textarea name="comment" placeholder="Пожелания к заказу, код домофона" maxlength="500"></textarea></label></fieldset><div class="order-summary"><span>Итого</span><strong>' + rubles(cartKnownTotal()) + '</strong></div><p class="small-note">' + (cartHasUnpricedItems() ? 'Стоимость позиций без указанной цены и доставки уточним при подтверждении. ' : 'Доставка уточняется при подтверждении. ') + 'Оплата после подтверждения рестораном.</p><button class="primary-button" type="submit">Продолжить оформление ↗</button><p class="small-note privacy-note">Контакты будут переданы только в выбранный вами мессенджер.</p></form>';
+  el.innerHTML = html;
+  var deliveryButtons = el.querySelectorAll("[data-delivery]"), timingButtons = el.querySelectorAll("[data-timing]"), cartButtons = el.querySelectorAll("[data-cart-change]"), k;
+  for (k = 0; k < deliveryButtons.length; k++) deliveryButtons[k].onclick = function() {
+    delivery = this.getAttribute("data-delivery");
+    var buttons = el.querySelectorAll("[data-delivery]"), z;
+    for (z = 0; z < buttons.length; z++) { if (buttons[z] === this) addClass(buttons[z], "selected"); else removeClass(buttons[z], "selected"); }
+    byId("deliveryNote").textContent = delivery === "pickup" ? "ТК Заречный, пав. 7-4" : "По Затону / Уфе. Стоимость уточним при подтверждении.";
+    byId("addressLabel").style.display = delivery === "delivery" ? "block" : "none";
+    byId("addressLabel").getElementsByTagName("input")[0].required = delivery === "delivery";
+  };
+  for (k = 0; k < timingButtons.length; k++) timingButtons[k].onclick = function() {
+    var selected = this.getAttribute("data-timing"), buttons = el.querySelectorAll("[data-timing]"), z;
+    timing = selected === "now" ? "Как можно скорее" : "";
+    for (z = 0; z < buttons.length; z++) { if (buttons[z] === this) addClass(buttons[z], "selected"); else removeClass(buttons[z], "selected"); }
+    byId("timeLabel").style.display = selected === "scheduled" ? "block" : "none";
+    byId("timeLabel").getElementsByTagName("input")[0].required = selected === "scheduled";
+  };
+  for (k = 0; k < cartButtons.length; k++) cartButtons[k].onclick = function() { change(this.getAttribute("data-cart-change"), this.getAttribute("data-j") === "true", Number(this.getAttribute("data-delta"))); };
+  byId("orderForm").onsubmit = function(event) {
+    event = event || window.event; if (event.preventDefault) event.preventDefault(); else event.returnValue = false;
+    var form = byId("orderForm"), fields = form.elements;
+    var data = {name:fields.name.value, phone:fields.phone.value, delivery:delivery, address:fields.address.value || "", timing:timing || fields.time.value, comment:fields.comment.value || ""};
+    if (!data.timing) return false;
+    var randomPart = String(Math.floor(Math.random() * 1000000)); while (randomPart.length < 6) randomPart = "0" + randomPart;
+    var orderId = "БП-" + randomPart;
+    confirmation = {id:orderId, receipt:receipt(orderId, data)}; renderDrawerContent(); return false;
+  };
+}
+function bindEvents() {
+  var open = byId("openCart");
+  if (open) open.onclick = openDrawer;
+  if (document.addEventListener) document.addEventListener("click", function(event) {
+    var target = event.target || event.srcElement, button, id, category, filterButtons, i;
+    button = closestWithAttribute(target, "data-change");
+    if (button) { change(button.getAttribute("data-change"), button.getAttribute("data-j") === "true", Number(button.getAttribute("data-delta"))); return; }
+    button = closestWithAttribute(target, "data-jalapeno");
+    if (button) { id = button.getAttribute("data-jalapeno"); jalapeno[id] = !jalapeno[id]; renderMenu(); return; }
+    button = closestWithAttribute(target, "data-filter");
+    if (!button) button = closestWithAttribute(target, "data-category");
+    if (button) {
+      category = button.getAttribute("data-filter") || button.getAttribute("data-category");
+      if (category) {
+        if (event.preventDefault) event.preventDefault();
+        activeFilter = category; filterButtons = document.querySelectorAll("[data-filter]");
+        for (i = 0; i < filterButtons.length; i++) { if (filterButtons[i].getAttribute("data-filter") === category) addClass(filterButtons[i], "active"); else removeClass(filterButtons[i], "active"); }
+        renderMenu(); if (window.history && window.history.replaceState) window.history.replaceState(null, "", "#menu");
+      }
+    }
+  }, false);
+}
+function bindMobileCartButton() {
+  var mobileButton = byId("mobileCartButton");
+  var existingButton = byId("openCart");
+  if (mobileButton && existingButton && mobileButton.getAttribute("data-bound") !== "1") {
+    mobileButton.setAttribute("data-bound", "1");
+    mobileButton.onclick = function() { existingButton.click(); };
+  }
+}
+function initMenu() {
+  bindMobileCartButton();
+  var grid = byId("productGrid");
+  if (!grid) return;
+  if (grid.getAttribute("data-menu-initialized") !== "1") {
+    grid.setAttribute("data-menu-initialized", "1");
+    bindEvents();
+  }
+  renderMenu();
+  updateCartCount();
+}
+if (document.addEventListener) document.addEventListener("DOMContentLoaded", initMenu, false);
+/* Also run immediately: this script is placed just before </body>. */
+initMenu();
+</script>
+</body></html>
